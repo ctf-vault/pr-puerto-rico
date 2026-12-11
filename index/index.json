@@ -1,4 +1,63 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "castors 2020",
+          "path": "competitions/castorsctf/2020",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "castorsctf-2020-main-uncategorized-001",
+                  "name": "abcbof",
+                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/001-abcbof",
+                  "slug": "001-abcbof"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "castorsctf-2020-main-uncategorized-002",
+                  "name": "babybof1",
+                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/002-babybof1",
+                  "slug": "002-babybof1"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "castorsctf-2020-main-uncategorized-003",
+                  "name": "babybof1_pt2",
+                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/003-babybof1-pt2",
+                  "slug": "003-babybof1-pt2"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "castorsctf-2020-main-uncategorized-004",
+                  "name": "babybof2",
+                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/004-babybof2",
+                  "slug": "004-babybof2"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "castorsctf-2020-main-uncategorized-005",
+                  "name": "babyfmt",
+                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/005-babyfmt",
+                  "slug": "005-babyfmt"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/castorsctf/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        }
+      ],
+      "id": "castorsctf",
+      "name": "castors",
+      "path": "competitions/castorsctf"
+    }
+  ],
   "schema_version": "1.0"
 }
