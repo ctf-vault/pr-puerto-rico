@@ -1,0 +1,64 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-pwn-003
+name: babybof2
+slug: 003-babybof2
+original_name: babybof2
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/pwn/babybof2
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 69f5a383b81cc0dc74df4d03a2b506f036b95f9532afc7b0c7569ab2ba1a7495
+  - path: flag.txt
+    algorithm: sha256
+    value: 442ab61c9f34407b17f045470eeb549c3efb8a3572aa9e8694ecd7d22132d478
+  - path: winners
+    algorithm: sha256
+    value: a3e23b3ef710d5c02deae490df4a337d9656989159a3fca12a403c53bd172c25
+  - path: winnerslevel.c
+    algorithm: sha256
+    value: 804f9869988575a3f0a35930379a28bc11039762e9ef19983e2903c186c2ece7
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/pwn/babybof2
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

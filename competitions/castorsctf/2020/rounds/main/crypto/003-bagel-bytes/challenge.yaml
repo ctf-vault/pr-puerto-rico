@@ -1,0 +1,67 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-crypto-003
+name: bagel-bytes
+slug: 003-bagel-bytes
+original_name: bagel-bytes
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/crypto/bagel-bytes
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 924918432262f559eb87f330e19c26192f3487abb91c0be93687c237f7a8e1ed
+  - path: Makefile
+    algorithm: sha256
+    value: 6a095d6a07cc3c85f2c88892bd108903053b9adc13116b336257f39b6355aaf3
+  - path: requirements.txt
+    algorithm: sha256
+    value: e27a288120bbd0d6ff65ed98af8c24d918e8bb509355d3e99acc2860a78d1597
+  - path: secret.py
+    algorithm: sha256
+    value: 2923d19dffa5defa6bbe008d31dbd0b2bfb27762dce6f1a771e329b7d88db4a2
+  - path: server.py
+    algorithm: sha256
+    value: ef5a31976b0803879dba922a93cfe54b324e78a2e04230d2a49732739eca3d61
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/crypto/bagel-bytes
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

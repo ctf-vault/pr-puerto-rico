@@ -1,0 +1,60 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-rev-005
+name: stacking
+slug: 005-stacking
+original_name: stacking
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: rev
+original_category: re
+description: Strings can live in different sections of the memory.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/re/stacking
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: desc.txt
+    algorithm: sha256
+    value: b25321564d565ac67e207f8c61026554ae451bc8f3db96fde5e5209b29995bd9
+  - path: stacking
+    algorithm: sha256
+    value: 439ccf3e69cf03046d01e320773d302f2acd0d458a270d103cf55dc1b9f2e6b3
+  - path: stacking.c
+    algorithm: sha256
+    value: 45b46d95f939d8fdbfd79760db28c3ed7207e2927d04033d398055c3356cc613
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/re/stacking
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

@@ -1,0 +1,66 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-rev-002
+name: obfuscating
+slug: 002-obfuscating
+original_name: obfuscating
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: rev
+original_category: re
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/re/obfuscating
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: bioef
+    algorithm: sha256
+    value: 1912d794629edf540bd8773e0285df18818a268ea36ae438efa79de5cc6a7f2e
+  - path: bioef_original.go
+    algorithm: sha256
+    value: 77303347fd14f08f2698e254479c26801a925bd8a3783464b49af8bda1814c87
+  - path: boef.go
+    algorithm: sha256
+    value: 18fe4e15d0f8fc3a1de97984848fe1515c8146bf49ffb52ef164f6b50ebd6f6b
+  - path: flag.txt
+    algorithm: sha256
+    value: 3a1a2c0b2fe148e0e868dc80e80e9aaa4cf1a8aa5fc8be3934523816a53c9126
+  - path: obfus
+    algorithm: sha256
+    value: 1a95a2b0a4572a96730a826dbb8dbe966d3f9cd0083742ed7cdd74336f9a9398
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/re/obfuscating
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

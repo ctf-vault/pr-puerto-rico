@@ -1,0 +1,104 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-web-003
+name: jwt
+slug: 003-jwt
+original_name: jwt
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: Due to my lack of understanding of Json Web Tokens I couldn't provide
+  a strong and good challege with a specific vulnerability. If this challenge is used
+  it will only consists of cracking the JWT token.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/web/jwt
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: certificates/cert.go
+    algorithm: sha256
+    value: ae7b3bbc4a4b25426d7c593d9d566f31fb9d35c60947d076fd332f6c66d7fa7b
+  - path: certificates/cert.pem
+    algorithm: sha256
+    value: d43950d205d8e209c39884d7fa8ee1c89f1751b2310bec9b3b462f11055fbc35
+  - path: certificates/key.pem
+    algorithm: sha256
+    value: 2f4936712063237506cca98bf4314dde4e3951baa9f74c3be44a593481d909a9
+  - path: controllers/check.go
+    algorithm: sha256
+    value: b9755fb1a0fd89ae218e5d449da07537545b4331c7a6068e49d37fc35d4657f1
+  - path: controllers/index.go
+    algorithm: sha256
+    value: 7a3d1afdf030d4ce72acddef7b109e8264e1045959c8711b03b532b796cfd77c
+  - path: controllers/login.go
+    algorithm: sha256
+    value: 156e67449b007c1368e1bc4762d331e5b4b1707be8f31d6bfb4096d980be8f74
+  - path: controllers/logout.go
+    algorithm: sha256
+    value: d14f70171157f244f982e6f43fe3ba7f404f54d1ca17ec459fe0050d80399db6
+  - path: controllers/register.go
+    algorithm: sha256
+    value: 6ee8e76ff7e90249ee9492c0ca27916c422d21cba9688e617a03fdecc6ba0f21
+  - path: controllers/user.go
+    algorithm: sha256
+    value: 3e2d799dad1394c9a4d6623a494e141c6d6c7a66f2ca3533c52e60825608c4ce
+  - path: main.go
+    algorithm: sha256
+    value: d28d2a045b1109787d878deaae0310130931ca6a870539ee6268c3c02764afae
+  - path: models/templates/index.gohtml
+    algorithm: sha256
+    value: 491ccdfecd88e0ab51a87629b560bb1eadd6ee78c422abf51eb071f8083e98e7
+  - path: models/templates/login.gohtml
+    algorithm: sha256
+    value: bc7169221da45a997c045fe06ce83ab4a66d5dffb84286ecfdb686d967360ab6
+  - path: models/templates/logout.gothml
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: models/templates/lounge.gothml
+    algorithm: sha256
+    value: 04cf96f4fc91c95b63f94549d2d092096b82636d37ba3cbde7bfc189d0bdf6d7
+  - path: models/templates/signup.gohtml
+    algorithm: sha256
+    value: 8f59b42475ab52c0f6b3319ea0debe383a28c123818f89a991089fae12e61aa0
+  - path: models/user.go
+    algorithm: sha256
+    value: d4e5d5d2aabee666156d9eee1c066b1c119c1d5c42c3fc2c8e9479d67f97e6d4
+  - path: readme.md
+    algorithm: sha256
+    value: a512c4ce1f977bd6397e05964efd4142d3d8309bebc2753e25e1a0a9ab0f36db
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/web/jwt
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

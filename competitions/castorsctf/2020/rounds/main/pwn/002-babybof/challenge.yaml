@@ -1,0 +1,79 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-pwn-002
+name: babybof
+slug: 002-babybof
+original_name: babybof
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/pwn/babybof
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .gdb_history
+    algorithm: sha256
+    value: b5705a227f10d30a6ca6e352735acf79b708ee2d6d26315ed9080052e73b413a
+  - path: bin/Dockerfile
+    algorithm: sha256
+    value: 19ddfa07723366be42c85947e179acf85217101a3305f66ec12fdcc4debbf97a
+  - path: bin/Makefile
+    algorithm: sha256
+    value: 3b70e10ada577b69857991437b80af24c86433d7eb9346fc87981c8ad382c735
+  - path: bin/babybof
+    algorithm: sha256
+    value: 53268d38a48332de6937834a4fdef1bf5a3fef8656edbc77bd532d0d311624cd
+  - path: bin/daemon.sh
+    algorithm: sha256
+    value: b347b05f62265e6b49b841f821962fe03a608abfca69d8d06eda97fa3dd5983b
+  - path: bin/flag.txt
+    algorithm: sha256
+    value: b3fbc263e9ee7065ec00dee3f84483ad83c97c085d0f1f964674704a4eb06a5a
+  - path: bin/shell_flag.txt
+    algorithm: sha256
+    value: ba7938a011398f1b14dd751e80043e6c1f8570db62752219bd9c9ad9da2025eb
+  - path: src/Makefile
+    algorithm: sha256
+    value: 316f7c7852f7281435651bc9db7ea440bff2984628cc2af413add9dc954bb270
+  - path: src/babybof.c
+    algorithm: sha256
+    value: c3fa8ecf2810445e385fd5bea8a034b8433268a143f2df8981f01bd62ba9bcdb
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/pwn/babybof
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (exploit/xpl.sh, exploit/xpl2.sh) was moved from original/
+  to the solvers/ tree at the mirrored challenge path.

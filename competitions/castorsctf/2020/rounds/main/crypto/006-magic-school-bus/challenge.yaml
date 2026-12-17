@@ -1,0 +1,66 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-crypto-006
+name: magic-school-bus
+slug: 006-magic-school-bus
+original_name: magic-school-bus
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/crypto/magic-school-bus
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 924918432262f559eb87f330e19c26192f3487abb91c0be93687c237f7a8e1ed
+  - path: Makefile
+    algorithm: sha256
+    value: 8d2a981a85785a6a03fa79d3c8c022f2316a791ef7fa0b7109b7f15cef2b4505
+  - path: requirements.txt
+    algorithm: sha256
+    value: 73dd0baf8e5438da8816254a073ee43b61f8b2cdef6f393e0059cdbc55cb8d9c
+  - path: secret.py
+    algorithm: sha256
+    value: 1b8bd78ac1a3901c25cf889debd3ca881d64f79e5f77b146ed38c0af5d447833
+  - path: server.py
+    algorithm: sha256
+    value: 09e07a10b90ffa2cd81a2e76be4a1f946c4ac85e83d050a0a486d2b207f90ec4
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/crypto/magic-school-bus
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

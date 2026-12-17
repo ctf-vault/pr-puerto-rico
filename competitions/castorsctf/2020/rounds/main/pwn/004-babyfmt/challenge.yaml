@@ -1,0 +1,76 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-pwn-004
+name: babyfmt
+slug: 004-babyfmt
+original_name: babyfmt
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/pwn/babyfmt
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .gdb_history
+    algorithm: sha256
+    value: c027b27a70f5a2af90ddc5b7b168cd3e2daa517c5673499eb641fb716ca84352
+  - path: bin/Dockerfile
+    algorithm: sha256
+    value: c14438d95438e10fabbe6e570afd431dc103c3e68c681d819be3a26d979d8045
+  - path: bin/Makefile
+    algorithm: sha256
+    value: 32d1374bfc33f8b79917a427a4211ebd274bc267691166b3098809ce04ecf075
+  - path: bin/babyfmt
+    algorithm: sha256
+    value: 594a9d9b540f3af97ef48c20a298770d14a500790ce16066ea195779c332098d
+  - path: bin/daemon.sh
+    algorithm: sha256
+    value: 10d6f23b13b579975651b1d66542b835c1feef48bc75ffa05eea6c23de260bb5
+  - path: bin/flag.txt
+    algorithm: sha256
+    value: 00a9ac9c0b86bd2dc6d25e91586a1e3318584ed8242e69101a349a7bb51b4079
+  - path: src/Makefile
+    algorithm: sha256
+    value: 7f0f6569a700ac128affb4bf347e173881c72f72f73e9731a5aca78c4aac8145
+  - path: src/babyfmt.c
+    algorithm: sha256
+    value: a2d227d2c8de3c9cf36892bc3e5e45dcbbd368debe26187b9910140190105a0d
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/pwn/babyfmt
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (exploit/solve.txt, exploit/xpl.sh) was moved from original/
+  to the solvers/ tree at the mirrored challenge path.

@@ -1,0 +1,57 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-misc-001
+name: gif
+slug: 001-gif
+original_name: gif
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/misc/gif
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: chal.gif
+    algorithm: sha256
+    value: 857226c9ef4097ec031bd6ec9d1a3d948839f4454305bdaf6b0db2f69a85f1e2
+  - path: flag.txt
+    algorithm: sha256
+    value: 3bc478747b384600ff0fbd147b65bdce132622e77e5bfa154e1fc2f34e2d2eb2
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/misc/gif
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

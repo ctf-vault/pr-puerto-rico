@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-crypto-002
+name: amazon
+slug: 002-amazon
+original_name: amazon
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/crypto/amazon
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: enc.txt
+    algorithm: sha256
+    value: b3ddb4bbe355ef4c2d75e282c8e445d20d31439ac9f9233df1d9bdb450a51d22
+  - path: genchal.py
+    algorithm: sha256
+    value: 22105a4e12fea4d0e3018ab93cbc617e4d3d2bc735dddd8583318180a535241b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/crypto/amazon
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

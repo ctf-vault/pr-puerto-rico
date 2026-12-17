@@ -1,0 +1,80 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-web-004
+name: quiz
+slug: 004-quiz
+original_name: quiz
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: This exercise has a .backup folder containing the source code. Once the
+  user navigates to the folder the source code will be printed to the browesr. ...
+  In the source code this can be seen as mux.GET("/test/:home/:directory/:file")
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/web/quiz
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: d8aef61538532bce2bb21472249045adeeb6a1d99885d07d1270641c6e74f1b5
+  - path: files/start.html
+    algorithm: sha256
+    value: dd2173abc948f4c21855b5149c54c21065bd9de03ceb3467285aa472008e456b
+  - path: flag.txt
+    algorithm: sha256
+    value: 83de04ef62855118225dc9a53bf1a04257871f7db77fce10d955acf7cfab0005
+  - path: main.go
+    algorithm: sha256
+    value: 6908b84fe713859fdbd927312622fc5a2b9dd339372cdcc53281ce1b13e443d6
+  - path: problems/answers.csv
+    algorithm: sha256
+    value: 8ddef9f88edb0539162429b22485b64cfe40d83694775e0fd9bdb8f17c5e5353
+  - path: problems/math.gohtml
+    algorithm: sha256
+    value: c1a0214fceab4ef32743f7b381ac76c1edc222027a4e3a390a8cd7cc8963c8fc
+  - path: problems/mathCheck.gohtml
+    algorithm: sha256
+    value: 082ff14e56f5adb34e875c5d1c49f48c1e7ea3cd403c01ff69c03d18bdf44bff
+  - path: problems/problems.csv
+    algorithm: sha256
+    value: 1d921cb4890748407bc2a5aef31fc0c01373d339bee2ada2950c00508d75d163
+  - path: readme.md
+    algorithm: sha256
+    value: b3216616db40861ce75427ee001897107e5fb2b8796192e329753d189bca8101
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/web/quiz
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

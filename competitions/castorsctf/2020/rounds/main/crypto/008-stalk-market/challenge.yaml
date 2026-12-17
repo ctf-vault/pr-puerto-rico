@@ -1,0 +1,64 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-crypto-008
+name: stalk-market
+slug: 008-stalk-market
+original_name: stalk-market
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/crypto/stalk-market
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 1c3313be0f6639ba6d8e7ff0980b97ecd9b68dd45d1376a6cc21c7670e6c8d9a
+  - path: Makefile
+    algorithm: sha256
+    value: 3ef08cf9f8643dbb9cea647ea9f068998c9e334c62bfc53c74d5dc2675986560
+  - path: secret.py
+    algorithm: sha256
+    value: bb660254be83c971bf4cbeab0902e0ec83e43abd726d4c5e6d7971f64e55a183
+  - path: server.py
+    algorithm: sha256
+    value: 0bab6c69a282296b9319553bbdebaa655dd69fbc04000a47d99cb078ced8c99a
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/crypto/stalk-market
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

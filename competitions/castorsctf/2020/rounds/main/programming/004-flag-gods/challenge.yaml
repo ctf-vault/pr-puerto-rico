@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-programming-004
+name: flag-gods
+slug: 004-flag-gods
+original_name: flag-gods
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: programming
+original_category: scripting
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/scripting/flag-gods
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: __pycache__/secret.cpython-38.pyc
+    reason: Python bytecode cache; excluded per preservation policy.
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 168fb798fa017c3e3efcde5bd93607f879685e2d65cf06baac562c88553b8cbe
+  - path: Makefile
+    algorithm: sha256
+    value: ce380647e7e79eaa1a29fd3e610416e055e8fda9a9b5fa274d27e0fda9993c9f
+  - path: secret.py
+    algorithm: sha256
+    value: 77d07b4b43aebc32c25cf8f74af18da28f1ba9d2ce8a22369cc663fc1de94a79
+  - path: server.py
+    algorithm: sha256
+    value: 8a8780cf5c7f9a7044115be0d514450367882704527ae918019b2b63c260cf01
+  - path: test.py
+    algorithm: sha256
+    value: fe170971a9aeaf9d649c7a5e1e7078979832abe8e2621f33b96d26021bfc1ed5
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/scripting/flag-gods
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

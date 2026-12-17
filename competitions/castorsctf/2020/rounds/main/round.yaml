@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2020-05-29'
+  end: '2020-05-31'
+statistics:
+  challenge_count: 40
+  participant_count: 122
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

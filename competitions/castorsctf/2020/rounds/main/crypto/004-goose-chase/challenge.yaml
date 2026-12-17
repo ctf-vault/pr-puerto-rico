@@ -1,0 +1,63 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-crypto-004
+name: goose-chase
+slug: 004-goose-chase
+original_name: goose-chase
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/crypto/goose-chase
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: chal.png
+    algorithm: sha256
+    value: 5f57f23bfda26325f7a5ddbb8f0cc68f3668cd2ec95c91ee44e2b65eb904d1a7
+  - path: chal.py
+    algorithm: sha256
+    value: affea093ba87ac47fe050b30b9681544b05e2434f586428304de400812438a7e
+  - path: goose_flag.png
+    algorithm: sha256
+    value: 49daadcc7deac61c56d4e45de35322666d436d16b621d15e60b4b780ab9cffdf
+  - path: goose_stole_the_key.png
+    algorithm: sha256
+    value: cac4ad02727f2cc9eb1185d054f7c96f8d60271bea966fd038f4a4c125e1e5f8
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/crypto/goose-chase
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

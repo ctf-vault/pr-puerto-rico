@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-forensics-002
+name: byte_manipulation
+slug: 002-byte-manipulation
+original_name: byte_manipulation
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/forensics/byte_manipulation
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: original.jpg
+    algorithm: sha256
+    value: 2e6ee40ef669357b9136ba7349d21e50ae2fe6587d9f861014af95b1ae2a0a1d
+  - path: pooh.jpg
+    algorithm: sha256
+    value: 43e8903f9d7d328c7cd2fe18fb8b7e764c0b06c025e3a6bd4f3b01977d1d87b1
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/forensics/byte_manipulation
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (solution.txt) was moved from original/ to the solvers/ tree
+  at the mirrored challenge path.

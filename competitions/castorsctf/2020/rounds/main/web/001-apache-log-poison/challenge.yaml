@@ -1,0 +1,78 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-web-001
+name: apache_log_poison
+slug: 001-apache-log-poison
+original_name: apache_log_poison
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/web/apache_log_poison
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 4e426095ce80f80197634c42734a58b3161c6c1bc0008a7d75ca5882b04e22c4
+  - path: flag.txt
+    algorithm: sha256
+    value: 67556716098c4d7848bc52d989181661de7aca95e984bcc57f96dc024abc2a0f
+  - path: php/app.php
+    algorithm: sha256
+    value: a3b67e069fd1ee9c0130aadd0d03aaf621db40a2130883e579714884271ca408
+  - path: php/games.php
+    algorithm: sha256
+    value: 904a9a24d4f5669eccef8c93dbc69efd52374153bd6de167af14117ab5d094c1
+  - path: php/index.php
+    algorithm: sha256
+    value: e052d50d065b8980393e31cf6ccdc811ca6b039203c0dfdc03d4f4971a553f4e
+  - path: php/music.php
+    algorithm: sha256
+    value: e39dfc4b85bf02e264529ec5e1a3c7ccdc2d20db9bf9e7f230bee2cd37ee5366
+  - path: php/people.php
+    algorithm: sha256
+    value: 756b49975f8fa26d282acea92e6c0116e8c1669213e95d6d75d390c2e28fa447
+  - path: php/reference.html
+    algorithm: sha256
+    value: 20e8c39bf81f8959086a09091bd79ffe4ced3b82aa1fcf899c519b59c3e42ea4
+  - path: php/space.php
+    algorithm: sha256
+    value: 93eae38901f868a996c9dda8a1337380dbaf315acf5e346ac370d5d5126d85e9
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/web/apache_log_poison
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

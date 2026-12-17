@@ -1,0 +1,66 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-programming-002
+name: arithmetics
+slug: 002-arithmetics
+original_name: arithmetics
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: programming
+original_category: scripting
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/scripting/arithmetics
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: __pycache__/secret.cpython-37.pyc
+    reason: Python bytecode cache; excluded per preservation policy.
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 168fb798fa017c3e3efcde5bd93607f879685e2d65cf06baac562c88553b8cbe
+  - path: Makefile
+    algorithm: sha256
+    value: cbe00ef80db7c2ddba0ba07b31a623617336d0a9f29c58564dfe56edc020f8db
+  - path: secret.py
+    algorithm: sha256
+    value: 2bf866868ba3cda02718b135217302dc2aa91ce5560f8103de0518bd64404879
+  - path: server.py
+    algorithm: sha256
+    value: 92bb5bdaf1523c029325bf7b00169fa000785803933693bd6f94815caa9be09b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/scripting/arithmetics
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

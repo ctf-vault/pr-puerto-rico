@@ -1,0 +1,61 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-crypto-009
+name: warmup
+slug: 009-warmup
+original_name: warmup
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/crypto/warmup
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: chal.png
+    algorithm: sha256
+    value: 82b7a8569d5706477ad2907b31faa8c6a393d850400b6d9893ba6b3712398312
+  - path: chal.txt
+    algorithm: sha256
+    value: 6a4723bea5ca4d2350e4e6073d77222a5bdb5a8aa76982cf39f6cb905df5dd80
+  - path: rsa.key
+    algorithm: sha256
+    value: a808c4877d22fc0ea0baacc88772d34db6b85fffa0880ed2ef03e5315c2fe193
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/crypto/warmup
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

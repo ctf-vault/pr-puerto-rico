@@ -1,0 +1,76 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-pwn-001
+name: abcbof
+slug: 001-abcbof
+original_name: abcbof
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/pwn/abcbof
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .gdb_history
+    algorithm: sha256
+    value: dfde935d2e83d1375563ed8eb42be4a82642d8e8795f675b201d5b3add02598a
+  - path: bin/Dockerfile
+    algorithm: sha256
+    value: 2e8d86597a739069d3b29902a4622410185ae06153edefef378489ecbcb430be
+  - path: bin/Makefile
+    algorithm: sha256
+    value: b0f7ae50f2dcce1db44f6d58950040e33dbbbba89f02360507fea2663e207862
+  - path: bin/abcbof
+    algorithm: sha256
+    value: d46f718fa03a6b0b9506105a2a9ba14496b5bc0930c6e7b0c32b14270d4542db
+  - path: bin/daemon.sh
+    algorithm: sha256
+    value: 04bda1d5dbbba458f3863c15226dbc4261958dd30db43af831859a5a7a516e7d
+  - path: bin/flag.txt
+    algorithm: sha256
+    value: f9845f48ef4518600bc4f184a4b83a176e1336ea91ca05a7e7e79bf5dff351c2
+  - path: source/Makefile
+    algorithm: sha256
+    value: 991ab661e2b75006d3643dc22fd85e00238eb578c0a0119071c06a24acfcc21f
+  - path: source/abcbof.c
+    algorithm: sha256
+    value: f0538eb5a9a4d2d1c1a12c54faff54390b9412016e28d4d4ac20a10683d75619
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/pwn/abcbof
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (exploit/xpl, exploit/xpl.sh) was moved from original/ to the
+  solvers/ tree at the mirrored challenge path.

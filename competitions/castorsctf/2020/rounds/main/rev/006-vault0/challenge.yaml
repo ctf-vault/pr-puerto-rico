@@ -1,0 +1,60 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-rev-006
+name: Vault 2
+slug: 006-vault0
+original_name: vault0
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: rev
+original_category: re
+description: Vault 0010. playing for thanks
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/re/vault0
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: chal.py
+    algorithm: sha256
+    value: ae6aa1e3f1ee63240b28cb48f1bbcb1915649d6f16c7aa3a8e5dec30262d5643
+  - path: description2.md
+    algorithm: sha256
+    value: f04d88452f0f8831e66adaf0b9aa0aac8dc9cb10d675e09b5129d30084525cad
+  - path: flag.txt
+    algorithm: sha256
+    value: 1ae81c11078fc3f5b605d07ec2d4e299f61cc47c74f16ba9b7d5e62dd50d85cf
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/re/vault0
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

@@ -10,39 +10,284 @@
             {
               "challenges": [
                 {
-                  "category": "uncategorized",
-                  "id": "castorsctf-2020-main-uncategorized-001",
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-001",
+                  "name": "101-dalmatians",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/001-101-dalmatians",
+                  "slug": "001-101-dalmatians"
+                },
+                {
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-002",
+                  "name": "amazon",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/002-amazon",
+                  "slug": "002-amazon"
+                },
+                {
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-003",
+                  "name": "bagel-bytes",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/003-bagel-bytes",
+                  "slug": "003-bagel-bytes"
+                },
+                {
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-004",
+                  "name": "goose-chase",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/004-goose-chase",
+                  "slug": "004-goose-chase"
+                },
+                {
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-005",
+                  "name": "jigglypuff",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/005-jigglypuff",
+                  "slug": "005-jigglypuff"
+                },
+                {
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-006",
+                  "name": "magic-school-bus",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/006-magic-school-bus",
+                  "slug": "006-magic-school-bus"
+                },
+                {
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-007",
+                  "name": "one-trick-pony",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/007-one-trick-pony",
+                  "slug": "007-one-trick-pony"
+                },
+                {
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-008",
+                  "name": "stalk-market",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/008-stalk-market",
+                  "slug": "008-stalk-market"
+                },
+                {
+                  "category": "crypto",
+                  "id": "castorsctf-2020-main-crypto-009",
+                  "name": "warmup",
+                  "path": "competitions/castorsctf/2020/rounds/main/crypto/009-warmup",
+                  "slug": "009-warmup"
+                },
+                {
+                  "category": "forensics",
+                  "id": "castorsctf-2020-main-forensics-001",
+                  "name": "Alternate_Data_Stream",
+                  "path": "competitions/castorsctf/2020/rounds/main/forensics/001-alternate-data-stream",
+                  "slug": "001-alternate-data-stream"
+                },
+                {
+                  "category": "forensics",
+                  "id": "castorsctf-2020-main-forensics-002",
+                  "name": "byte_manipulation",
+                  "path": "competitions/castorsctf/2020/rounds/main/forensics/002-byte-manipulation",
+                  "slug": "002-byte-manipulation"
+                },
+                {
+                  "category": "forensics",
+                  "id": "castorsctf-2020-main-forensics-003",
+                  "name": "usb",
+                  "path": "competitions/castorsctf/2020/rounds/main/forensics/003-usb",
+                  "slug": "003-usb"
+                },
+                {
+                  "category": "misc",
+                  "id": "castorsctf-2020-main-misc-001",
+                  "name": "gif",
+                  "path": "competitions/castorsctf/2020/rounds/main/misc/001-gif",
+                  "slug": "001-gif"
+                },
+                {
+                  "category": "misc",
+                  "id": "castorsctf-2020-main-misc-002",
+                  "name": "pitfall",
+                  "path": "competitions/castorsctf/2020/rounds/main/misc/002-pitfall",
+                  "slug": "002-pitfall"
+                },
+                {
+                  "category": "misc",
+                  "id": "castorsctf-2020-main-misc-003",
+                  "name": "to-plant-a-seed",
+                  "path": "competitions/castorsctf/2020/rounds/main/misc/003-to-plant-a-seed",
+                  "slug": "003-to-plant-a-seed"
+                },
+                {
+                  "category": "misc",
+                  "id": "castorsctf-2020-main-misc-004",
+                  "name": "two-paths",
+                  "path": "competitions/castorsctf/2020/rounds/main/misc/004-two-paths",
+                  "slug": "004-two-paths"
+                },
+                {
+                  "category": "programming",
+                  "id": "castorsctf-2020-main-programming-001",
+                  "name": "able-sisters",
+                  "path": "competitions/castorsctf/2020/rounds/main/programming/001-able-sisters",
+                  "slug": "001-able-sisters"
+                },
+                {
+                  "category": "programming",
+                  "id": "castorsctf-2020-main-programming-002",
+                  "name": "arithmetics",
+                  "path": "competitions/castorsctf/2020/rounds/main/programming/002-arithmetics",
+                  "slug": "002-arithmetics"
+                },
+                {
+                  "category": "programming",
+                  "id": "castorsctf-2020-main-programming-003",
+                  "name": "base-runner",
+                  "path": "competitions/castorsctf/2020/rounds/main/programming/003-base-runner",
+                  "slug": "003-base-runner"
+                },
+                {
+                  "category": "programming",
+                  "id": "castorsctf-2020-main-programming-004",
+                  "name": "flag-gods",
+                  "path": "competitions/castorsctf/2020/rounds/main/programming/004-flag-gods",
+                  "slug": "004-flag-gods"
+                },
+                {
+                  "category": "programming",
+                  "id": "castorsctf-2020-main-programming-005",
+                  "name": "shop-glitch",
+                  "path": "competitions/castorsctf/2020/rounds/main/programming/005-shop-glitch",
+                  "slug": "005-shop-glitch"
+                },
+                {
+                  "category": "pwn",
+                  "id": "castorsctf-2020-main-pwn-001",
                   "name": "abcbof",
-                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/001-abcbof",
+                  "path": "competitions/castorsctf/2020/rounds/main/pwn/001-abcbof",
                   "slug": "001-abcbof"
                 },
                 {
-                  "category": "uncategorized",
-                  "id": "castorsctf-2020-main-uncategorized-002",
-                  "name": "babybof1",
-                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/002-babybof1",
-                  "slug": "002-babybof1"
+                  "category": "pwn",
+                  "id": "castorsctf-2020-main-pwn-002",
+                  "name": "babybof",
+                  "path": "competitions/castorsctf/2020/rounds/main/pwn/002-babybof",
+                  "slug": "002-babybof"
                 },
                 {
-                  "category": "uncategorized",
-                  "id": "castorsctf-2020-main-uncategorized-003",
-                  "name": "babybof1_pt2",
-                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/003-babybof1-pt2",
-                  "slug": "003-babybof1-pt2"
-                },
-                {
-                  "category": "uncategorized",
-                  "id": "castorsctf-2020-main-uncategorized-004",
+                  "category": "pwn",
+                  "id": "castorsctf-2020-main-pwn-003",
                   "name": "babybof2",
-                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/004-babybof2",
-                  "slug": "004-babybof2"
+                  "path": "competitions/castorsctf/2020/rounds/main/pwn/003-babybof2",
+                  "slug": "003-babybof2"
                 },
                 {
-                  "category": "uncategorized",
-                  "id": "castorsctf-2020-main-uncategorized-005",
+                  "category": "pwn",
+                  "id": "castorsctf-2020-main-pwn-004",
                   "name": "babyfmt",
-                  "path": "competitions/castorsctf/2020/rounds/main/uncategorized/005-babyfmt",
-                  "slug": "005-babyfmt"
+                  "path": "competitions/castorsctf/2020/rounds/main/pwn/004-babyfmt",
+                  "slug": "004-babyfmt"
+                },
+                {
+                  "category": "pwn",
+                  "id": "castorsctf-2020-main-pwn-005",
+                  "name": "fmtme",
+                  "path": "competitions/castorsctf/2020/rounds/main/pwn/005-fmtme",
+                  "slug": "005-fmtme"
+                },
+                {
+                  "category": "rev",
+                  "id": "castorsctf-2020-main-rev-001",
+                  "name": "mapping",
+                  "path": "competitions/castorsctf/2020/rounds/main/rev/001-mapping",
+                  "slug": "001-mapping"
+                },
+                {
+                  "category": "rev",
+                  "id": "castorsctf-2020-main-rev-002",
+                  "name": "obfuscating",
+                  "path": "competitions/castorsctf/2020/rounds/main/rev/002-obfuscating",
+                  "slug": "002-obfuscating"
+                },
+                {
+                  "category": "rev",
+                  "id": "castorsctf-2020-main-rev-003",
+                  "name": "ransom",
+                  "path": "competitions/castorsctf/2020/rounds/main/rev/003-ransom",
+                  "slug": "003-ransom"
+                },
+                {
+                  "category": "rev",
+                  "id": "castorsctf-2020-main-rev-004",
+                  "name": "reverse-me",
+                  "path": "competitions/castorsctf/2020/rounds/main/rev/004-reverse-me",
+                  "slug": "004-reverse-me"
+                },
+                {
+                  "category": "rev",
+                  "id": "castorsctf-2020-main-rev-005",
+                  "name": "stacking",
+                  "path": "competitions/castorsctf/2020/rounds/main/rev/005-stacking",
+                  "slug": "005-stacking"
+                },
+                {
+                  "category": "rev",
+                  "id": "castorsctf-2020-main-rev-006",
+                  "name": "Vault 2",
+                  "path": "competitions/castorsctf/2020/rounds/main/rev/006-vault0",
+                  "slug": "006-vault0"
+                },
+                {
+                  "category": "rev",
+                  "id": "castorsctf-2020-main-rev-007",
+                  "name": "Vault 3",
+                  "path": "competitions/castorsctf/2020/rounds/main/rev/007-vault1",
+                  "slug": "007-vault1"
+                },
+                {
+                  "category": "rev",
+                  "id": "castorsctf-2020-main-rev-008",
+                  "name": "xor",
+                  "path": "competitions/castorsctf/2020/rounds/main/rev/008-xor",
+                  "slug": "008-xor"
+                },
+                {
+                  "category": "web",
+                  "id": "castorsctf-2020-main-web-001",
+                  "name": "apache_log_poison",
+                  "path": "competitions/castorsctf/2020/rounds/main/web/001-apache-log-poison",
+                  "slug": "001-apache-log-poison"
+                },
+                {
+                  "category": "web",
+                  "id": "castorsctf-2020-main-web-002",
+                  "name": "cookies_n_databases",
+                  "path": "competitions/castorsctf/2020/rounds/main/web/002-cookies-n-databases",
+                  "slug": "002-cookies-n-databases"
+                },
+                {
+                  "category": "web",
+                  "id": "castorsctf-2020-main-web-003",
+                  "name": "jwt",
+                  "path": "competitions/castorsctf/2020/rounds/main/web/003-jwt",
+                  "slug": "003-jwt"
+                },
+                {
+                  "category": "web",
+                  "id": "castorsctf-2020-main-web-004",
+                  "name": "quiz",
+                  "path": "competitions/castorsctf/2020/rounds/main/web/004-quiz",
+                  "slug": "004-quiz"
+                },
+                {
+                  "category": "web",
+                  "id": "castorsctf-2020-main-web-005",
+                  "name": "shortcuts",
+                  "path": "competitions/castorsctf/2020/rounds/main/web/005-shortcuts",
+                  "slug": "005-shortcuts"
+                },
+                {
+                  "category": "web",
+                  "id": "castorsctf-2020-main-web-006",
+                  "name": "xss_not_really",
+                  "path": "competitions/castorsctf/2020/rounds/main/web/006-xss-not-really",
+                  "slug": "006-xss-not-really"
                 }
               ],
               "division_id": null,
@@ -55,7 +300,7 @@
         }
       ],
       "id": "castorsctf",
-      "name": "castors",
+      "name": "castors CTF",
       "path": "competitions/castorsctf"
     }
   ],

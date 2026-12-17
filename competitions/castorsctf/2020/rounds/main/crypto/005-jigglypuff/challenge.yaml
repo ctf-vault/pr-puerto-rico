@@ -1,0 +1,67 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-crypto-005
+name: jigglypuff
+slug: 005-jigglypuff
+original_name: jigglypuff
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/crypto/jigglypuff
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: chal.png
+    algorithm: sha256
+    value: 10ae2f661d9e46ef368eda50fa9d330fb4296f54464683e008d0a1db03e14324
+  - path: flag.txt
+    algorithm: sha256
+    value: 4ddb7efbe5d966174fdbeea858a870433155dc3564e2db838f37b5735cc3cd2d
+  - path: jigglypuff.png
+    algorithm: sha256
+    value: 1f38157499e96ca06b35bf6bdd30d8e7b611d1b56c4cd4cb3483397285c3b0e2
+  - path: lyrics.py
+    algorithm: sha256
+    value: 87e931f7b0dd318a4420990941063b4334f932f44a4c8f4f25d10bfffe06ceaa
+  - path: msb.py
+    algorithm: sha256
+    value: 823919e64748d3a40627a4da4c7b737650401d53fc425514e33156e5e09b518c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/crypto/jigglypuff
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

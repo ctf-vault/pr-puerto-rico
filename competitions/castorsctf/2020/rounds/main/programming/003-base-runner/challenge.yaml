@@ -1,0 +1,67 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-programming-003
+name: base-runner
+slug: 003-base-runner
+original_name: base-runner
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: programming
+original_category: scripting
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/scripting/base-runner
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 168fb798fa017c3e3efcde5bd93607f879685e2d65cf06baac562c88553b8cbe
+  - path: Makefile
+    algorithm: sha256
+    value: 5c688badfd5513ba808f88a2c12227a73ee8628c6a1fb1f840c073cb78742f55
+  - path: secret.py
+    algorithm: sha256
+    value: 970d62be35b9709adc51018428cf18f1a67a1397cff2af6563abee833b2284a6
+  - path: server.py
+    algorithm: sha256
+    value: b6866cbf1c4c2251881d1ac8a23be00453f61658ff2bbb15c1ec3049293a2b14
+  - path: test.py
+    algorithm: sha256
+    value: f3ac1076c0716047aab13548411746da1f8df81ded8fcd1e4a21b0697c0de05e
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/scripting/base-runner
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (sol.py) was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

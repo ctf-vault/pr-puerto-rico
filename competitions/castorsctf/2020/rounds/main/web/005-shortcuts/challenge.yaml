@@ -1,0 +1,121 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-web-005
+name: shortcuts
+slug: 005-shortcuts
+original_name: shortcuts
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: These "shortcuts" are mini Go programs that run a simple command and
+  print out the result, which is read by the main.go file and printed out to the user.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/web/shortcuts
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 676cecf54e95bf8def95992b9ae0568d622066edd2687db5263d042998f8bca4
+  - path: controllers/.list.csv
+    algorithm: sha256
+    value: 94b14da912ac079bd7e68c500118234529a86e4cd4c28de48fe5a4c8388adf0d
+  - path: controllers/functions.go
+    algorithm: sha256
+    value: 96d0a623cbca591d787e9d0b41dc135c735730ea9f499e203b001f3bc45e68fd
+  - path: controllers/session.go
+    algorithm: sha256
+    value: 8571bfe599efd9af2a21b149e01194a0aa782eca7e35432fc8d6b0dd8cd7af42
+  - path: flag.txt
+    algorithm: sha256
+    value: 9cddbec6a7135cb2f1429cd57b7f39246875a759fe616cb1ddac922008681f73
+  - path: main.go
+    algorithm: sha256
+    value: 3f977317cd4d991ebd953b313d94b2e8b6b0c8dda71af8b328877d18754fed49
+  - path: models/shortcuts.go
+    algorithm: sha256
+    value: 6f6a4571f8a740f00450747f692eb2ca566f6e4f19a6aac81d8a312e3ab6116f
+  - path: readme.md
+    algorithm: sha256
+    value: 1c43dfd80c5dca37f8f8f57c485e4d62cf6b9013247da12d4fa93aa3916ed333
+  - path: shortcuts/connections.go
+    algorithm: sha256
+    value: 686ad89a3f43eafdea153c9670d176d0912d88631fcd7a99c3469f7b12b20676
+  - path: shortcuts/flag.go
+    algorithm: sha256
+    value: 746529ae4bedf861310ad8d606d6fa10c79a6e467461378195f74d728ee1649b
+  - path: shortcuts/hotfixes.go
+    algorithm: sha256
+    value: 0f6509749262e0a44e559e7d5204732ac83b0105b3249441222c914817d978cc
+  - path: shortcuts/log.go
+    algorithm: sha256
+    value: ba6c02a326483577d6652b58b5d5c894a6e0fcb69f25996a9596ce811c559afc
+  - path: shortcuts/main.go
+    algorithm: sha256
+    value: 4582941d34e43e31c3de5f71cb5db8742a48205aeb1297b270e7af8b9b1079c8
+  - path: shortcuts/processes.go
+    algorithm: sha256
+    value: 7c0da278a53dfc50634fbad5fed33c9f36c17a8c082c7718ab5141cd66968517
+  - path: shortcuts/test.go
+    algorithm: sha256
+    value: 1b67af2a820fc417eed37365ab0e130e97c5ecc642ba14fa7140dcdccaf68d05
+  - path: shortcuts/uptime.go
+    algorithm: sha256
+    value: 06e1423bc91f78e2b034446d003fc396d373b13b0cff8c98489606342169fc25
+  - path: shortcuts/users.go
+    algorithm: sha256
+    value: 58ce54ee5882877666ebf639f283cdfef7db7669e742bb83f28dadc595829735
+  - path: shortcuts/whereami.go
+    algorithm: sha256
+    value: 67cc1c1d9f605c34643165ac1b392b1fd56a8330a4665bf4658a40988de16369
+  - path: shortcuts/whoami.go
+    algorithm: sha256
+    value: a6a8bea09803302f67a5a74d63df1fb598f65556c7a01a3da32b50fba4be7754
+  - path: templates/index.html
+    algorithm: sha256
+    value: 6c7860dc971b3d6285cf50d9ba05323af6929df16fbf73d218d4d1f37ca60642
+  - path: templates/list.gohtml
+    algorithm: sha256
+    value: 4add9d800b6f061d9d7429afcce2b0522409d835e823f746cfb6f8af6404495e
+  - path: templates/notfound.html
+    algorithm: sha256
+    value: 00df6278b9d04854d6297aca9ff755da9ecb53d275e5ed50ed9256fb70c3b291
+  - path: templates/shortcut.gohtml
+    algorithm: sha256
+    value: c21d75d3654ee737b1b76eaed2e8bfe7c2c8ff439c8bb7d6d376f681e3415cab
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/web/shortcuts
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

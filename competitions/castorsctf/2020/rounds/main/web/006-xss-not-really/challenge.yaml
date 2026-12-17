@@ -1,0 +1,78 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-web-006
+name: xss_not_really
+slug: 006-xss-not-really
+original_name: xss_not_really
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/web/xss_not_really
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 96dc1736fcfa572e84bfe87924236b07ce34f2e7d8c9111af8519c1a4d6b1e9f
+  - path: controllers/controller.go
+    algorithm: sha256
+    value: 8abe3acc75a97198ab1b4936f559ed1d97a9031622614f753bcd2cf8ab5da025
+  - path: flag.txt
+    algorithm: sha256
+    value: 83b396cc56b9c29c5d8366cd17c618fc0678aa5e2efd5d24cb8b57514fc90e32
+  - path: main.go
+    algorithm: sha256
+    value: 7ae553d3737908cd995dc0300f31d557e401f8722b9f3d4ba63100e7fe9b8799
+  - path: models/models.go
+    algorithm: sha256
+    value: 0dd2fc16790f6909376578363588417ebfbff73d70a6655e88c071a350684296
+  - path: templates/.flagkindsir.html
+    algorithm: sha256
+    value: d35e4dcc8ffb87a09d7b24e2cb6e482d571932b71b545bc29d56ccb207f1a0d1
+  - path: templates/index.html
+    algorithm: sha256
+    value: 5dad502012e27e292e37f618985494db7f7c2ecb246c8686a3099e1ae455683f
+  - path: templates/puppies.html
+    algorithm: sha256
+    value: 55e0f2c106a533545c61ef772af27fd71b2b5c88dc7bb99964a683eb8454c65e
+  - path: templates/rubics.html
+    algorithm: sha256
+    value: 38869a32bd753a239f6060d5954fb9f3e5e9133fdbd1f734cc1793aaeeb367fb
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/web/xss_not_really
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

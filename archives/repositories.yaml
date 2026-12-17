@@ -1,5 +1,52 @@
-# Registry of upstream repositories and archives.
-# Copy items from templates/archive.yaml into repositories.
-# A registry entry is not permission to redistribute its contents.
-schema_version: "1.0"
-repositories: []
+schema_version: '1.0'
+repositories:
+- schema_version: '1.0'
+  id: castorsctf20-official
+  name: castorsCTF20 (official challenge repository)
+  source:
+    type: github
+    url: https://github.com/cyber-castors/castorsCTF20
+    owner: cyber-castors
+    repository: castorsCTF20
+    branch: master
+    commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+    path: challenges
+  competition_id: castorsctf
+  edition_year: 2020
+  round_id: main
+  maintainer:
+    type: organization
+    name: Cyber Castors
+    url: null
+  access:
+    visibility: public
+    access_date: '2026-12-17'
+  content_types:
+  - challenge_materials
+  - solutions
+  - infrastructure
+  challenge_count: 40
+  categories:
+  - crypto
+  - forensics
+  - misc
+  - pwn
+  - re
+  - scripting
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-17'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: Official challenge repository
+    url: https://github.com/cyber-castors/castorsCTF20
+    type: official_repository
+    accessed: '2026-12-17'
+  notes: Official challenge repository for castorsCTF 2020. The repository has no
+    LICENSE file. On 2026-12-17 the archive maintainer instructed that sources with
+    no license file be recorded as MIT, and the challenge files were copied into the
+    2020 main round. Solver material was moved from original/ to the mirrored solvers/
+    tree.

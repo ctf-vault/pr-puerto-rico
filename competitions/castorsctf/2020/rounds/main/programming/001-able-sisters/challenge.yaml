@@ -1,0 +1,108 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-programming-001
+name: able-sisters
+slug: 001-able-sisters
+original_name: able-sisters
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: programming
+original_category: scripting
+description: Receive order json. Generate new json (API) to send to Tom Nook. The
+  Able Sisters are releasing their online shopping App for the Nook Phone! Timmy and
+  Tommy coded the mobile app and left it vulnerable to web injects. Hackers are using
+  this to modify the item prices and generate sha256 receipts with a fraudulent order
+  total. This could pose unprecedented losses in Bells for The Able Sisters. Your
+  job is to detect if the sha256 receipt received from the API is well constructed
+  and to Nook for shipping.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/scripting/able-sisters
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 168fb798fa017c3e3efcde5bd93607f879685e2d65cf06baac562c88553b8cbe
+  - path: Makefile
+    algorithm: sha256
+    value: 408a344fb2524438d60742573180a6c4c13acd2b6e829da1949585eddf6d2aff
+  - path: catalog.py
+    algorithm: sha256
+    value: 9a04c5a7211019157e55f910659ece2e760dfbf418e238a181148441353296b8
+  - path: catalog.zip
+    algorithm: sha256
+    value: 819cbacea61e2be904093a184e3ae4109f02601dedb358bc80a7615e42af23a0
+  - path: desc.txt
+    algorithm: sha256
+    value: 18d6798b6ce093bdb3da446cc2b75f74422399891df9129003530e8ee7814646
+  - path: disclaimer.txt
+    algorithm: sha256
+    value: 6bc197960ded7a3681ffba2d3c4e143bb4c2dcec8063850aae0ea28ce9b1f725
+  - path: json/accessories.json
+    algorithm: sha256
+    value: b16a18c36df47d14ce9e56279f6430ad91b56094493fcf0c60079c6c143cec28
+  - path: json/bottoms.json
+    algorithm: sha256
+    value: 9619c452cf6fc65fc2c6556b8919d47d60df47673242df04c5f6a91c7e3116f0
+  - path: json/dresses.json
+    algorithm: sha256
+    value: 0aa5d162add85a1627e9792be2779cadf1a766a953f639c5091a389bf4e7d282
+  - path: json/hats.json
+    algorithm: sha256
+    value: a7112b4b2a383bff2a72392315d08f804e824456b4d03001f9e57384350fa9f2
+  - path: json/shoes.json
+    algorithm: sha256
+    value: 4c950b09eae0d003e433bdc807a53742623273470ff196b4e322278e80d9ddc9
+  - path: json/socks.json
+    algorithm: sha256
+    value: a74537a0bbcb78d8485c119dbf114a664faa500f21a1ea049ebf1a7324a16f99
+  - path: json/tops.json
+    algorithm: sha256
+    value: 97f4e8134b899173df1be74c13e31ea3a43fe980e04cc3b5da6699b5433ca2c1
+  - path: json/villagers.json
+    algorithm: sha256
+    value: ad0a50be95c4318a78e70861a847aa6bf79946d7e1bc599446538c8732c62c4c
+  - path: parse.py
+    algorithm: sha256
+    value: eecf40608ce2aacf29aa10db005b8fb3fafe4daa9eea7e451bd6c4e0c8a23f77
+  - path: test.py
+    algorithm: sha256
+    value: 6643844a0958d7de39cafe3330b09cec6761afbf7dc36530d9beee63a04529f4
+  - path: villagers.py
+    algorithm: sha256
+    value: 2fbd5e1c343e4c50d8837179da0758c1e7a0539126629608bf01b7930f9294b3
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/scripting/able-sisters
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null

@@ -1,0 +1,64 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-programming-005
+name: shop-glitch
+slug: 005-shop-glitch
+original_name: shop-glitch
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: programming
+original_category: scripting
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/scripting/shop-glitch
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 6a475f51e66f3809e7cd5c7f01f2f6bce9f7770fa6163ad1801f6bc3ff909269
+  - path: Makefile
+    algorithm: sha256
+    value: b7440c3c15700f08d42a4eae8cea0206b4da0455eee306d9ee23be780f8a632b
+  - path: flag.txt
+    algorithm: sha256
+    value: 9e287fb2710498c128737f69bbd8e67e6163bc0ac359ff0dac76d7b796e0c9bd
+  - path: main.go
+    algorithm: sha256
+    value: baca1e13db2baf00d700bd23c5f4c946c5b35460b0e3bab99f939053de7eb74d
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/scripting/shop-glitch
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (solver.py) was moved from original/ to the solvers/ tree at
+  the mirrored challenge path.

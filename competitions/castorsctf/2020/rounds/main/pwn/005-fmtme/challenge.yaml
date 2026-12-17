@@ -1,0 +1,67 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-pwn-005
+name: fmtme
+slug: 005-fmtme
+original_name: fmtme
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/pwn/fmtme
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .gdb_history
+    algorithm: sha256
+    value: 13accd2b7b1c87e09df6bfd422d43674116c70497b1eb45c666c159246d71756
+  - path: bin/Dockerfile
+    algorithm: sha256
+    value: 15ca9bf51198941e0858fbae24313c166a148ae659a609c3162f1b92637f69da
+  - path: bin/flag.txt
+    algorithm: sha256
+    value: ae2a7a0ab91b06316af9cff4594621813f4660795afc527a3ef8631d452e69d8
+  - path: bin/format
+    algorithm: sha256
+    value: 3abffcfef13379b82fe0baa003683e32516e24664f48d9f6acdc2bf9cf05fca4
+  - path: src/fmtme.c
+    algorithm: sha256
+    value: 03c2ce5c6bb821b8f18d09885ad3cfe96e431a4e517daa183212e691d39336ac
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/pwn/fmtme
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: Solver material (exploit/exploit_formatstring.py) was moved from original/
+  to the solvers/ tree at the mirrored challenge path.

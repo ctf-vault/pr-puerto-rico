@@ -1,0 +1,104 @@
+schema_version: '1.0'
+id: castorsctf-2020-main-web-002
+name: cookies_n_databases
+slug: 002-cookies-n-databases
+original_name: cookies_n_databases
+competition_id: castorsctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: 'This exercise works by validating the cookie from a client''s browser
+  against a predefined number: 3123213. ... The second part of the exercise consists
+  of injecting an SQL database to achieve data leakage.'
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: Cyber Castors
+provenance:
+  archive_id: castorsctf20-official
+  source_type: git
+  repository: https://github.com/cyber-castors/castorsCTF20
+  commit: e88a0b24562cf9ec1ddd51e4ede378469f42271c
+  original_path: challenges/web/cookies_n_databases
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: ffcbf4f694abdb8a6379673b1e20aa2b5448485282ed98b62769c18826531014
+  - path: controllers/car.go
+    algorithm: sha256
+    value: e6cf71c4c8eb960d9e49bc8cc73aee059f301d1b595f9d0fe2832e7d66639690
+  - path: controllers/createCars.go
+    algorithm: sha256
+    value: 868b1ce8303395f89475e3cfd1055e3994fe67826102c7ac243f002e84d21aeb
+  - path: controllers/db.go
+    algorithm: sha256
+    value: d8c4dbe549de2f619cf31e5883cae7d7a846af82d8a15c5ed612b07c097df37a
+  - path: controllers/dealer.go
+    algorithm: sha256
+    value: 6ff399f2a66889eb5b246557840d77b832a0a49058b7cd51b2b3697993723c18
+  - path: controllers/search.go
+    algorithm: sha256
+    value: 6479ef9c7aca9bbc3881737c935596bed1ef564314e961283c85a69ab2b6eebe
+  - path: controllers/yes_no.go
+    algorithm: sha256
+    value: bb0119394eeb7b8f212b6cc8a7b583289875485b1260cec9896f0b5c53834d0c
+  - path: main.go
+    algorithm: sha256
+    value: d236ff85e7fbdb428427229e2c03c73664f8adc3a001d1774a7d08c11dac5789
+  - path: models/car.go
+    algorithm: sha256
+    value: 6038f651a65857dda3850cb312436871413bf297b8bfb00165f7f3e6c0b03462
+  - path: models/templates/car.gohtml
+    algorithm: sha256
+    value: 5c62e12747107ea6f1bbbf52814088a845d1b3196628bb45f73b4065202eecb9
+  - path: models/templates/home.gohtml
+    algorithm: sha256
+    value: c53accfeaf90d3c4e8ff9439ea0f26295e5ca664e9d1c9ba42b3c603263f1800
+  - path: models/templates/login.gohtml
+    algorithm: sha256
+    value: 617b0b1df1a5b2692106b2d0fbfa8686b7564c29ec5a7680854f6baa1df1b973
+  - path: models/templates/show.gohtml
+    algorithm: sha256
+    value: a6563b5e19c3846cceefaabf69fa183c3646f768e0913cefb68c513d886cd083
+  - path: models/templates/sorry.html
+    algorithm: sha256
+    value: 340666952066ea07921183c020600f16dba3f72596fb6221f57299c24aea7396
+  - path: models/templates/welcome.html
+    algorithm: sha256
+    value: f6a0c222d5e41d8bd0a6142b1361f9815dffd177528b22474a0d16ab29ff8f5b
+  - path: models/user.go
+    algorithm: sha256
+    value: 9685a719601e290f8d40772666d97ec0e04958086ee37576c30598a7603e20bd
+  - path: readme.md
+    algorithm: sha256
+    value: cea9caf497a2437bdfa4858ea09eea3d26b619f9732fe8322cb4be404bf31239
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: The source repository has no LICENSE file. Archive maintainer
+    instruction of 2026-12-17 records a source with no license file as MIT.
+environment:
+  type: docker
+  services: []
+  requirements: []
+references:
+- title: Official challenge repository
+  url: https://github.com/cyber-castors/castorsCTF20/tree/e88a0b24562cf9ec1ddd51e4ede378469f42271c/challenges/web/cookies_n_databases
+  type: official_repository
+  accessed: '2026-12-16'
+verification: verified
+notes: null
